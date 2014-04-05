@@ -1,1 +1,1 @@
-Welcome to the WiiDataDownloader wiki!
+Falls etwas nützliches und/oder Wissenswertes zu WDD hinzugefügt wird, wird es in die WDD KB eingefügt.
