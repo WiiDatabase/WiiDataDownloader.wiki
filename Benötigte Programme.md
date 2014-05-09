@@ -1,4 +1,5 @@
-Nach dem Herunterladen wird WDD noch nicht bereit zum Starten sein. Dazu werden einige Zusatzprogramme benötigt, die hier auf GitHub nicht angeboten werden.
+Die Support-Dateien sind seit Commit e00511a878a5554cb9f998d90785a4861c1df1f7 schon im Download enthalten!
+Du hast hier aber die Möglichkeit, diese herunterzuladen, falls sie gelöscht wurden.
 
 ## Benötigte Zusatzprogramme
 * [7za.exe](http://7-zip.org/download.html) (7-Zip Command Line Version)
@@ -7,6 +8,3 @@ Nach dem Herunterladen wird WDD noch nicht bereit zum Starten sein. Dazu werden 
 * [sfk.exe](http://stahlworks.com/dev/swiss-file-knife.html)
 * [wget.exe](http://users.ugent.be/~bpuype/wget/#download)
 Die Dateien müssen in den Support-Ordner verschoben werden!
-
-## Starten
-Dazu einfach "Starte WDD.bat" doppelklicken
