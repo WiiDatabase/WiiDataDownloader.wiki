@@ -1,4 +1,4 @@
-Die Support-Dateien sind seit Commit e00511a878a5554cb9f998d90785a4861c1df1f7 schon im Download enthalten!
+Die Support-Dateien sind seit Commit [https://github.com/Brawl345/WiiDataDownloader/commit/e00511a878a5554cb9f998d90785a4861c1df1f7](e00511a878) schon im Download enthalten!
 Du hast hier aber die Möglichkeit, diese herunterzuladen, falls sie gelöscht wurden.
 
 ## Benötigte Zusatzprogramme
