@@ -1,0 +1,1 @@
+Copyright 2013-2014 [WiiDatabase Team](http://wiidatabase.de), veröffentlicht unter der GPL v3
