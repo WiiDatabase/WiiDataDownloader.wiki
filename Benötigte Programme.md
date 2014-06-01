@@ -7,4 +7,5 @@ Du hast hier aber die Möglichkeit, diese herunterzuladen, falls sie gelöscht w
 * [nusd.exe](https://github.com/wiiNinja/NUS.downloader.command.line) (Von der [Releases](https://github.com/wiiNinja/NUS.downloader.command.line/releases/tag/v1.0)-Seite laden!)
 * [sfk.exe](http://stahlworks.com/dev/swiss-file-knife.html)
 * [wget.exe](http://users.ugent.be/~bpuype/wget/#download)
+
 Die Dateien müssen in den Support-Ordner verschoben werden!
