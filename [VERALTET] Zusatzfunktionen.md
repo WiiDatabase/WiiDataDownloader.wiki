@@ -1,1 +1,0 @@
-Diese Seite wird demnächst entfernt. Bitte konsultiere die Seite "[Optionen](https://github.com/Brawl345/WiiDataDownloader/wiki/Optionen)".
