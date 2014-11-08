@@ -1,0 +1,11 @@
+Der WiiDataDownloader unterstützt ab [https://github.com/Brawl345/WiiDataDownloader/commit/c0c3b4c568b36e512eed292293935c1efe18a592 Pre-Alpha Build 426] sogennannte "Module". Dies sind kleine Batch-Programme, mit denen WDD erweitert werden kann-
+
+== Ein Modul schreiben ==
+Ein Modul kannst du ganz einfach schreiben, allerdings musst/kannst du dich an verschiedene Kriterien halten. Dein Modul sollte immer so anfangen:
+<pre>@echo off
+CLS
+%header%
+echo.</pre>
+Das leert den Bildschirm und zeigt den %header% an. Danach sind dir keine Grenzen gesetzt! Sieh dir WDD selbst an und mach dich schlau, wie du falsche Eingaben handlest.
+
+''In Zukunft kommt hier mehr''
