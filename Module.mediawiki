@@ -8,4 +8,8 @@ CLS
 echo.</pre>
 Das leert den Bildschirm und zeigt den %header% an. Danach sind dir keine Grenzen gesetzt! Sieh dir WDD selbst an und mach dich schlau, wie du falsche Eingaben handlest.
 
+'''Das Modul MUSS mit'''
+<pre>:endedesmoduls</pre>
+'''enden!'''
+
 ''In Zukunft kommt hier mehr''
